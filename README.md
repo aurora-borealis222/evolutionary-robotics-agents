@@ -12,7 +12,7 @@ Harder tasks:
 
 ## Evaluate a program
 ```
-TASK=PullCubeTool-v1 RES=256 python evaluate.py seed_tool.py START N (scenes START..START+N-1)
+TASK=PullCubeTool-v1 RES=256 python evaluate.py seed-programs/seed_tool.py START N (scenes START..START+N-1)
 ```
 
 ## Create videos
@@ -46,12 +46,12 @@ python summarize.py runs
 python plot_results.py runs TaskName=start_heldout_success ...
 ```
 
-## Other directories
+## Project directories
 
-- *videos* directory contains videos with successful and failed executions of harder tasks **PullCubeTool-v1** and **PullCubeToolRot-v1**. Videos of warm-up tasks can be found in Jupyter notebooks
+- *videos* directory contains videos with successful and failed executions of harder tasks **PullCubeTool-v1** and **PullCubeToolRot-v1**. Videos of warm-up tasks can be found in Jupyter notebooks.
 - *starts* contains start programs
 - *runs* contains all the runs. Run name follows the template **TaskName_mode_s{n}** where *n* is a run number. For every run there are:
   - Programs
   - Log
-  - Heldout results 
+  - Held-out results 
 - *notebooks* contains two Jupyter notebooks: one with warm-up tasks and another one with harder tasks
