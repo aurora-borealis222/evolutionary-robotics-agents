@@ -48,7 +48,7 @@ python plot_results.py runs TaskName=start_heldout_success ...
 
 ## Project directories
 
-- *videos* directory contains videos with successful and failed executions of harder tasks **PullCubeTool-v1** and **PullCubeToolRot-v1**. Videos of warm-up tasks can be found in Jupyter notebooks.
+- *videos* directory contains sample video recordings that demonstrate both successful and failed executions of harder tasks **PullCubeTool-v1** and **PullCubeToolRot-v1**. Examples of videos of warm-up tasks can be found in Jupyter notebooks.
 - *starts* contains start programs
 - *runs* contains all the runs. Run name follows the template **TaskName_mode_s{n}** where *n* is a run number. For every run there are:
   - Programs
