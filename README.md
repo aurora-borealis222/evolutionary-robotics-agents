@@ -33,7 +33,7 @@ TASK=... RES=256 python evolve.py --mode whole|hint|stage|resample|hint-shuffled
 ## Reference (hand-written) programs
 
 - *seed_\*.py* solve the tasks with the same RobotAPI
-- *weak_\*.py* are deliberately broken (debug only).
+- *weak_\*.py* are deliberately broken (debug only)
 
 ## Summary of all runs
 
@@ -45,3 +45,9 @@ python summarize.py runs
 ```
 python plot_results.py runs TaskName=start_heldout_success ...
 ```
+
+## Videos
+
+*videos* directory contains videos with successful and failed executions of harder tasks **PullCubeTool-v1** and **PullCubeToolRot-v1**.
+
+Videos of warm-up tasks can be found in Jupyter notebooks.
