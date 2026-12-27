@@ -10,6 +10,12 @@ Harder tasks:
 - PullCubeTool-v1
 - PullCubeToolRot-v1 (our variant, see custom_envs.py)
 
+## LLM
+
+**Gemini Helium**, free tier
+
+**GEMINI_API_KEY** and **LLM_MODEL** are env vars; keep ONE model for all runs.
+
 ## Evaluate a program
 ```
 TASK=PullCubeTool-v1 RES=256 python evaluate.py seed-programs/seed_tool.py START N (scenes START..START+N-1)
@@ -31,9 +37,6 @@ TASK=... RES=256 python evolve.py --mode whole|hint|stage|resample|hint-shuffled
 ```
 python summarize.py runs
 ```
-
-## LLM
-**GEMINI_API_KEY** and **LLM_MODEL** env vars; keep ONE model for all runs.
 
 ## Plots
 ```
