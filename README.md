@@ -87,9 +87,3 @@ Per-run values, statistics and the discussion are in the report; raw numbers in 
 - The first batch of videos was mislabelled (ManiSkill writes no file for an episode without a simulator step); use `make_videos.py`.
 - The reference programs fail sometimes in `pull` ("screw plan failed"): the planner has no fallback.
 - Not implemented: diagnosis from robot-observable signals only, causal attribution by pose substitution (see the report's limitations).
-
-## LLM
-
-**Gemini Helium**, free tier
-
-**GEMINI_API_KEY** and **LLM_MODEL** are env vars; keep ONE model for all runs.
