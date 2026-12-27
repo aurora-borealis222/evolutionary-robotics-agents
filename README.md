@@ -30,7 +30,7 @@ Harder tasks:
   - Held-out results
 - *seed-programs* contains reference (hand-written) programs for debugging, solve the tasks with the same RobotAPI.
 - *weak-programs* - hand-written programs deliberately broken (debug only).
-- *videos* directory contains video recordings that demonstrate both successful and failed executions of harder tasks **PullCubeTool-v1** and **PullCubeToolRot-v1**. Examples of videos of warm-up tasks can be found in Jupyter notebooks.
+- *videos* directory contains video recordings that demonstrate both successful and failed executions of harder tasks **PullCubeTool-v1** and **PullCubeToolRot-v1**. Examples of videos of both warm-up and harder tasks can be found in Jupyter notebooks as well.
 - *notebooks* contains two Jupyter notebooks with experiments for warm-up and harder tasks.
 - *results* - outputs of the scripts, contains main results.
 
@@ -83,7 +83,7 @@ Per-run values, statistics and the discussion are in the report; raw numbers in 
 
 ## Known issues
 - No sandbox: generated code runs in the evaluator process behind a static filter (no imports, no underscore attributes).
-- `PullCubeToolRot_stage_s1` logged 100 instead of 90 episodes and a duplicate record id (two processes briefly wrote to one directory); see `results/check_logs.txt`.
-- The first batch of videos was mislabelled (ManiSkill writes no file for an episode without a simulator step); use `make_videos.py`.
+- Two searches have a repeated record id in `log.jsonl` (`PullCubeToolRot_stage_s1`, id 7, which also logged 100 instead of 90 episodes; `PullCubeTool_resample_s1`, id 5), probably because two processes briefly wrote to one run directory. The program file of the best id was not the best logged program, so we re-evaluated the best logged program on the 50 held-out scenes: 0.76 instead of 0.70 (Rot, stage, s1) and 0.88 instead of 0.72 (Tool, resample, s1). All tables and figures use the re-evaluated values (`heldout_fixed.json` in those two run directories); see `results/check_logs.txt`. For these two runs `heldout.json` was replaced by the re-evaluated result (`heldout_fixed.json`); the original file is kept as `heldout_old.json` for transparency.
+- The first batch of videos was mislabelled (ManiSkill writes no file for an episode without a simulator step). The videos were saved anyway for demo purposes; use `make_videos.py` to generate more, also you can check Jupyter notebook with main experiments.
 - The reference programs fail sometimes in `pull` ("screw plan failed"): the planner has no fallback.
 - Not implemented: diagnosis from robot-observable signals only, causal attribution by pose substitution (see the report's limitations).
