@@ -76,8 +76,8 @@ TASK=PullCubeToolRot-v1 RES=256 python make_videos.py runs/PullCubeToolRot_hint_
 ## Main results (held-out success, 50 scenes, mean of repeats)
 | task (start) | whole | hint | stage | resample | hint-shuffled |
 |---|---|---|---|---|---|
-| PullCubeTool (0.76) | 0.82 | 0.88 | 0.90 | 0.80 | 0.77 |
-| PullCubeToolRot (0.68) | 0.68 | 0.81 | 0.79 | 0.78 | 0.68 |
+| PullCubeTool (0.76) | 0.82 | 0.88 | 0.90 | 0.88 | 0.77 |
+| PullCubeToolRot (0.68) | 0.68 | 0.81 | 0.81 | 0.78 | 0.68 |
 
 Per-run values, statistics and the discussion are in the report; raw numbers in `results/`.
 
