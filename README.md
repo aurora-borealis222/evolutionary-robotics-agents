@@ -35,12 +35,6 @@ python summarize.py runs
 ## LLM
 **GEMINI_API_KEY** and **LLM_MODEL** env vars; keep ONE model for all runs.
 
-
-## Reference (hand-written) programs
-
-- *seed-programs/seed_\*.py* solve the tasks with the same RobotAPI
-- *weak-programs/weak_\*.py* are deliberately broken (debug only)
-
 ## Plots
 ```
 python plot_results.py runs TaskName=start_heldout_success ...
@@ -48,10 +42,13 @@ python plot_results.py runs TaskName=start_heldout_success ...
 
 ## Project directories
 
-- *videos* directory contains video recordings that demonstrate both successful and failed executions of harder tasks **PullCubeTool-v1** and **PullCubeToolRot-v1**. Examples of videos of warm-up tasks can be found in Jupyter notebooks.
-- *starts* contains start programs
+- *starts* contains start programs.
 - *runs* contains all the runs. Run name follows the template **TaskName_mode_s{n}** where *n* is a run number. For every run there are:
   - Programs
   - Log
-  - Held-out results 
+  - Held-out results
+- *seed-programs* contains reference (hand-written) programs for debugging, solve the tasks with the same RobotAPI.
+- *weak-programs* - hand-written programs deliberately broken (debug only).
+- *videos* directory contains video recordings that demonstrate both successful and failed executions of harder tasks **PullCubeTool-v1** and **PullCubeToolRot-v1**. Examples of videos of warm-up tasks can be found in Jupyter notebooks.
 - *notebooks* contains two Jupyter notebooks with experiments for warm-up and harder tasks.
+- *results* - result plots for search and held-out
