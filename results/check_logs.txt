@@ -1,0 +1,42 @@
+run                                  records episodes  dup ids dup same code best==file minutes<=
+PullCubeToolRot_hint-shuffled_s0           9       90       []             -       True        -0
+PullCubeToolRot_hint-shuffled_s1           9       90       []             -       True        -0
+PullCubeToolRot_hint_s0                    9       90       []             -       True        -0
+PullCubeToolRot_hint_s1                    9       90       []             -       True        -0
+PullCubeToolRot_hint_s2                    9       90       []             -       True        -0
+PullCubeToolRot_hint_s3                    9       90       []             -       True        -0
+PullCubeToolRot_resample_s0                9       90       []             -       True         0
+PullCubeToolRot_resample_s1                9       90       []             -       True         0
+PullCubeToolRot_stage_s0                   9       90       []             -       True        -0
+PullCubeToolRot_stage_s1                  10      100      [7]         False      False        -0
+PullCubeToolRot_stage_s2                   9       90       []             -       True        -0
+PullCubeToolRot_stage_s3                   9       90       []             -       True         0
+PullCubeToolRot_whole_s0                   9       90       []             -       True         0
+PullCubeToolRot_whole_s1                   9       90       []             -       True         0
+PullCubeToolRot_whole_s2                   9       90       []             -       True         0
+PullCubeToolRot_whole_s3                   9       90       []             -       True         0
+PullCubeTool_hint-shuffled_s0              9       90       []             -       True        -0
+PullCubeTool_hint-shuffled_s1              9       90       []             -       True        -0
+PullCubeTool_hint_s0                       9       90       []             -       True         0
+PullCubeTool_hint_s1                       9       90       []             -       True         0
+PullCubeTool_hint_s2                       9       90       []             -       True        -0
+PullCubeTool_hint_s3                       9       90       []             -       True         0
+PullCubeTool_resample_s0                   9       90       []             -       True        -0
+PullCubeTool_resample_s1                   9       90      [5]         False      False        -0
+PullCubeTool_stage_s0                      9       90       []             -       True        -0
+PullCubeTool_stage_s1                      9       90       []             -       True         0
+PullCubeTool_stage_s2                      9       90       []             -       True        -0
+PullCubeTool_stage_s3                      9       90       []             -       True        -0
+PullCubeTool_whole_s0                      9       90       []             -       True        -0
+PullCubeTool_whole_s1                      9       90       []             -       True         0
+PullCubeTool_whole_s2                      9       90       []             -       True        -0
+PullCubeTool_whole_s3                      9       90       []             -       True        -0
+
+LLM models in logs: ['gemini-helium']
+
+Runs to inspect (duplicate ids or best record != prog file):
+  PullCubeToolRot_stage_s1: best==file False, duplicate ids [7]
+  PullCubeTool_resample_s1: best==file False, duplicate ids [5]
+If best==file is False: write the code of the best record to a file and re-run the held-out evaluation:
+  python -c "import json;rs=[json.loads(l) for l in open('runs/NAME/log.jsonl')];b=max([r for r in rs if r.get('accepted',True)],key=lambda r:r['score']);open('best_from_log.py','w').write(b['code'])"
+  TASK=... RES=256 python evaluate.py best_from_log.py 1000 50

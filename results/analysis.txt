@@ -1,0 +1,52 @@
+== held-out success per task and mode ==
+
+PullCubeTool (start 0.76)
+  whole          n=4 values=0.86 0.88 0.76 0.78 mean=0.820 sd=0.059 gain=+0.060 improved=3/4 tokens=242,562 accepted=6/32 zero-score children=0 failing stages(all repeats)={'perceive': 22, 'hook': 14}
+  hint           n=4 values=0.84 0.92 0.84 0.92 mean=0.880 sd=0.046 gain=+0.120 improved=4/4 tokens=204,638 accepted=6/32 zero-score children=0 failing stages(all repeats)={'hook': 13, 'perceive': 10, 'pull': 1}
+  stage          n=4 values=0.86 0.88 0.90 0.94 mean=0.895 sd=0.034 gain=+0.135 improved=4/4 tokens=174,125 accepted=5/32 zero-score children=0 failing stages(all repeats)={'perceive': 8, 'hook': 13}
+  resample       n=2 values=0.88 0.88 mean=0.880 sd=0.000 gain=+0.120 improved=2/2 tokens=228,366 accepted=16/16 zero-score children=0 failing stages(all repeats)={'perceive': 6, 'hook': 5, 'pull': 1}
+  hint-shuffled  n=2 values=0.78 0.76 mean=0.770 sd=0.014 gain=+0.010 improved=1/2 tokens=245,683 accepted=2/16 zero-score children=0 failing stages(all repeats)={'perceive': 18, 'hook': 5}
+  permutation p (two-sided):
+    whole vs hint: 0.171
+    whole vs stage: 0.143
+    whole vs resample: 0.267
+    whole vs hint-shuffled: 0.400
+    hint vs stage: 0.714
+    hint vs resample: 1.000
+    hint vs hint-shuffled: 0.133
+    stage vs resample: 0.800
+    stage vs hint-shuffled: 0.067
+    resample vs hint-shuffled: 0.333
+
+PullCubeToolRot (start 0.68)
+  whole          n=4 values=0.68 0.68 0.68 0.68 mean=0.680 sd=0.000 gain=+0.000 improved=0/4 tokens=313,120 accepted=0/32 zero-score children=0 failing stages(all repeats)={'perceive': 60, 'hook': 4}
+  hint           n=4 values=0.74 0.84 0.80 0.86 mean=0.810 sd=0.053 gain=+0.130 improved=4/4 tokens=340,834 accepted=11/32 zero-score children=0 failing stages(all repeats)={'perceive': 23, 'pull': 3, 'hook': 12}
+  stage          n=4 values=0.74 0.76 0.84 0.88 mean=0.805 sd=0.066 gain=+0.125 improved=4/4 tokens=306,527 accepted=11/33 zero-score children=0 failing stages(all repeats)={'perceive': 24, 'hook': 9, 'pull': 6}
+  resample       n=2 values=0.74 0.82 mean=0.780 sd=0.057 gain=+0.100 improved=2/2 tokens=247,368 accepted=16/16 zero-score children=0 failing stages(all repeats)={'hook': 15, 'perceive': 7}
+  hint-shuffled  n=2 values=0.68 0.68 mean=0.680 sd=0.000 gain=+0.000 improved=0/2 tokens=318,058 accepted=0/16 zero-score children=0 failing stages(all repeats)={'perceive': 30, 'hook': 2}
+  permutation p (two-sided):
+    whole vs hint: 0.029
+    whole vs stage: 0.029
+    whole vs resample: 0.067
+    whole vs hint-shuffled: 1.000
+    hint vs stage: 1.000
+    hint vs resample: 0.667
+    hint vs hint-shuffled: 0.067
+    stage vs resample: 0.600
+    stage vs hint-shuffled: 0.133
+    resample vs hint-shuffled: 0.333
+
+== pooled over tasks: gain over the task's start program (exploratory, not pre-planned) ==
+  whole          n=8 mean gain=+0.030
+  hint           n=8 mean gain=+0.125
+  stage          n=8 mean gain=+0.130
+  resample       n=4 mean gain=+0.110
+  hint-shuffled  n=4 mean gain=+0.005
+  whole vs hint: p=0.0039  Holm-adjusted=0.0117
+  hint vs stage: p=0.9150  Holm-adjusted=0.9150
+  hint vs hint-shuffled: p=0.0040  Holm-adjusted=0.0117
+  (secondary) whole vs stage: p=0.0030
+  (secondary) whole vs resample: p=0.0263
+  (secondary) whole vs hint-shuffled: p=0.4747
+
+written: results/heldout_by_run.csv, failures_table.tex

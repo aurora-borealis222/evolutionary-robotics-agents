@@ -1,0 +1,11 @@
+task,mode,n,values...
+PullCubeTool,whole,4,0.86,0.88,0.76,0.78
+PullCubeTool,hint,4,0.84,0.92,0.84,0.92
+PullCubeTool,stage,4,0.86,0.88,0.90,0.94
+PullCubeTool,resample,2,0.88,0.88
+PullCubeTool,hint-shuffled,2,0.78,0.76
+PullCubeToolRot,whole,4,0.68,0.68,0.68,0.68
+PullCubeToolRot,hint,4,0.74,0.84,0.80,0.86
+PullCubeToolRot,stage,4,0.74,0.76,0.84,0.88
+PullCubeToolRot,resample,2,0.74,0.82
+PullCubeToolRot,hint-shuffled,2,0.68,0.68
