@@ -34,6 +34,23 @@ Harder tasks:
 - *notebooks* contains two Jupyter notebooks with experiments for warm-up and harder tasks.
 - *results* - outputs of the scripts, contains main results.
 
+## Installation
+```
+# setup vulkan
+!mkdir -p /usr/share/vulkan/icd.d
+!wget -q https://raw.githubusercontent.com/haosulab/ManiSkill/main/docker/nvidia_icd.json
+!wget -q https://raw.githubusercontent.com/haosulab/ManiSkill/main/docker/10_nvidia.json
+!mv nvidia_icd.json /usr/share/vulkan/icd.d
+!mv 10_nvidia.json /usr/share/glvnd/egl_vendor.d/10_nvidia.json
+!apt-get update && apt-get install -y --no-install-recommends libvulkan-dev
+# dependencies
+!pip install --upgrade mani_skill tyro
+```
+
+```
+!pip install -q -r requirements.txt
+```
+
 ## Reproduce
 1. Check the reference program: `TASK=PullCubeTool-v1 RES=256 python evaluate.py seed_tool.py 0 20`
 
